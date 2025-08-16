@@ -1,0 +1,14 @@
+{
+  "name": "nginx-demo",
+  "version": "1.0.0",
+  "description": "A Node.js application serving a static HTML file, used for load balancing with NGINX.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Abdullah Hamada",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1"
+  }
+}

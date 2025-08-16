@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>NGINX Demo App</title>
+</head>
+<body>
+  <h1>Welcome to the NGINX Demo Application</h1>
+  <p>This page is served by <strong id="app-name"></strong>.</p>
+  <p>Container hostname: <strong id="host-name"></strong></p>
+
+  <h2>Static File Test</h2>
+  <p>If the image below loads, static file serving works:</p>
+  <img src="/images/demo.png" alt="Demo Image" width="200">
+
+  <script>
+    fetch("/api/info")
+      .then(res => res.json())
+      .then(data => {
+        document.getElementById('app-name').innerText = data.appName;
+        document.getElementById('host-name').innerText = data.hostname;
+      });
+  </script>
+</body>
+</html>
